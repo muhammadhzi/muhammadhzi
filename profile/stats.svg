@@ -2,9 +2,9 @@
 <rect width="560" height="180" rx="10" fill="#1a1b27"/>
 <text x="28.0" y="42.0" font-size="20" fill="#22b8d6" font-weight="600">muhammadhzi&#x27;s GitHub stats</text>
 <text x="28.0" y="84.0" font-size="15" fill="#c9d1d9">Total contributions</text>
-<text x="260.0" y="84.0" font-size="16" fill="#22b8d6" font-weight="700" text-anchor="end">10</text>
-<text x="300.0" y="84.0" font-size="15" fill="#c9d1d9">Total commits</text>
-<text x="532.0" y="84.0" font-size="16" fill="#22b8d6" font-weight="700" text-anchor="end">7</text>
+<text x="260.0" y="84.0" font-size="16" fill="#22b8d6" font-weight="700" text-anchor="end">100</text>
+<text x="300.0" y="84.0" font-size="15" fill="#c9d1d9">Public commits</text>
+<text x="532.0" y="84.0" font-size="16" fill="#22b8d6" font-weight="700" text-anchor="end">10</text>
 <text x="28.0" y="120.0" font-size="15" fill="#c9d1d9">Pull requests</text>
 <text x="260.0" y="120.0" font-size="16" fill="#22b8d6" font-weight="700" text-anchor="end">0</text>
 <text x="300.0" y="120.0" font-size="15" fill="#c9d1d9">Issues</text>
