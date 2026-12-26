@@ -53,6 +53,3 @@ Current student majoring in CS @ Northeastern University
  
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/muhammadhzi">muhammadhzi</a></i></p>
- 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/muhammadhzi">muhammadhzi</a></i></p>
