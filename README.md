@@ -12,8 +12,8 @@
  
 Current student majoring in CS @ Northeastern University
  
-🔭 &nbsp;I'm currently working on **Python Vibe Coding Projects**  
-🌱 &nbsp;I'm currently learning **Object Oriented Coding**  
+🔭 &nbsp;I'm currently working on **Personal Coding Projects**  
+🌱 &nbsp;I'm currently learning **Java**  
 ⚡ &nbsp;Fun fact: **I once spent 12 hours coding straight**
  
 ### 🛠️ Tech Stack
