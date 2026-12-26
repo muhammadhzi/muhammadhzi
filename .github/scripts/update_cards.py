@@ -101,7 +101,7 @@ def fetch(login: str) -> tuple[list[tuple[str, int]], list[tuple[date, int]]]:
     repositories = user["repositories"]
     stats = [
         ("Total contributions", contributions),
-        ("Total commits", commits),
+        ("Public commits", commits),
         ("Pull requests", user["pullRequests"]["totalCount"]),
         ("Issues", user["issues"]["totalCount"]),
         ("Public repositories", repositories["totalCount"]),
